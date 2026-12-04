@@ -12,7 +12,7 @@
 - 🤝 I’m looking for help with **DevOps**
 - 👨‍💻 All of my projects are available at [ashraf111.in](http://ashraf111.in)
 - 💬 Ask me about **DevOps**
-- 📫 Reach me at **ashrafalifaniband85gmail.com**
+- 📫 Reach me at **ashrafalifaniband85@gmail.com**
 - ⚡ Fun fact: **I love Photography 📸**
 
 ---
